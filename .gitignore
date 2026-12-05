@@ -1,0 +1,12 @@
+target/
+out/
+.smarttomcat/
+.idea/workspace.xml
+.idea/shelf/
+.idea/httpRequests/
+.idea/queries/
+.idea/dataSources/
+.idea/dataSources.local.xml
+*.iml
+*.log
+.DS_Store
